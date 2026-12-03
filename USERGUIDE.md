@@ -1,5 +1,7 @@
 # User Guide — German Income Tax Skill
 
+**Author: Hermann Samimi** · [Buy Me A Coffee](https://buymeacoffee.com/hermannsamimi)
+
 How to get rigorous, citation-backed German tax answers from your LLM. For install instructions see [`README.md`](README.md); this guide is for asking questions.
 
 ---

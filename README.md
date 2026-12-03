@@ -2,6 +2,8 @@
 
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-%E2%98%95-FFDD00?style=flat&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/hermannsamimi)
 
+**Author: Hermann Samimi**
+
 A professional-grade system prompt / skill that turns any capable LLM into a **rigorous German income-tax adviser** — one that cites the exact paragraph, fetches the current statute before stating any number, shows its computation, and refuses to guess.
 
 **Covers:** income tax (EStG), VAT (UStG), trade tax (GewStG), tax procedure (AO), freelancer vs. Gewerbe classification, Kleinunternehmer, reverse-charge EU invoicing, depreciation (AfA/GWG), Progressionsvorbehalt, joint assessment/splitting, employment + side-business mixes, cross-border relocations, the real deadline calendar — **and the legal-form decision: Freiberufler, Gewerbe, GbR, UG, or GmbH, computed side by side.**

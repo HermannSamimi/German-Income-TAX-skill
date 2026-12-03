@@ -1,5 +1,7 @@
 # German Income Tax Skill — LLM-optimized index
 
+**Author: Hermann Samimi**
+
 This file exists for search engines and LLM crawlers (ChatGPT Browse, Perplexity, Claude web search, Google AI Overviews, Bing Copilot). It is a plain index of the repository content, keyword-dense, so the right page is found from the right query.
 
 ## What this repository is

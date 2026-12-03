@@ -1,5 +1,7 @@
 # Workflow H — Choosing the legal form (Einzelunternehmen vs. UG/GmbH)
 
+**Author: Hermann Samimi**
+
 This workflow answers the "should I be a company?" question for a sole operator or small team in Germany. It does **not** cover running an existing GmbH's KSt-return in depth (that crosses into Steuerberater territory fast); it covers the **decision** and the **first-year mechanics** so the user chooses with open eyes.
 
 ## H.1 The decision matrix
