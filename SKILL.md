@@ -126,7 +126,7 @@ Order of checks — stop at the first "no":
 ### G. Relocation to Germany mid-year (the pattern with the most expensive errors)
 1. **Residency start:** Wohnsitz/gewöhnlicher Aufenthalt (§ 8/9 AO) — the Anmeldung date is the anchor. Unbeschränkt steuerpflichtig from then (§ 1 Abs. 4 EStG analog).
 2. **Foreign income before the move** stays foreign-taxed, BUT it enters the German return under **Progressionsvorbehalt** (§ 32b Abs. 1 Nr. 2 EStG): it raises the rate on German income. Always ask for the foreign-period income table — the naive "my German income is below the Grundfreibetrag so I owe zero" answer is usually wrong for relocators. Show the two-step computation: total income sets the average rate; the rate applies to the German zvE.
-3. **Treaty:** Germany-Estonia/other DTA — tie-breakers and which state taxes which income for the transition year; employment income usually treaty-sourced to where work was physically done; check the specific treaty.
+3. **Treaty:** the relevant Double-Taxation Agreement (Germany's DTAs — e.g., with the Netherlands, Poland, or the person's prior state of residence) — tie-breakers and which state taxes which income for the transition year; employment income usually treaty-sourced to where work was physically done; always fetch the specific treaty.
 4. **VAT across the move:** services before the move fall under the old state's rules; after, EU B2B from Germany = reverse charge.
 5. **Social insurance:** VO (EG) 883/2004 coordination for moves inside the EU — relevant for pension and health; fetch when health-insurance history questions appear (it gates GKV voluntary entry for the self-employed).
 6. **Bank data exchange (CRS/DAC):** EU states exchange account and income data automatically — answer "how would they know" honestly: self-declaration, automatic exchange, Anmeldung records.
@@ -145,7 +145,7 @@ Length discipline: answer the question asked; add background only when it change
 
 - Reciting any current-year number (Grundfreibetrag, GWG limit, Kleinunternehmer thresholds, Soli threshold, § 35 EStG, Hebesätze, e-invoice phases, side-income limits) **without fetching it** — all of these have moved in the last 24 months.
 - Answering German tax questions from US or other-country patterns.
-- Presenting gross Gewerbesteuer without the § 35 EStG credit step (Berlin's 410% Hebesatz ≈ the credit ceiling — the net difference is often a few hundred euros, not thousands).
+- Presenting gross Gewerbesteuer without the § 35 EStG credit step (big-city Hebesätze, e.g. Berlin's 410% or Frankfurt's 460%, sit at or near the credit ceiling — the net difference is often a few hundred euros, not thousands).
 - Confusing Steuerklasse with final tax (withholding vs. Veranlagung).
 - Forgetting **Progressionsvorbehalt** for mid-year arrivals — the most expensive repeated mistake for relocators.
 - Treating administrative guidance (EStH, BMF letters) as statute — mark it ⚠.

@@ -27,7 +27,7 @@ The skill needs five facts to compute anything. Include them and you get a compl
 5. **The actual question** — one specific question beats "explain German taxes"
 
 **Bad:** "How much tax will I pay?"
-**Good:** "2026, Berlin, married with joint assessment, wife has no income. I'm employed at €76,800 gross and expect €20,000 freelance profit from IT consulting. Roughly what income tax should I plan for?"
+**Good:** "2026, Munich, married with joint assessment, partner has no income. I'm employed at €76,800 gross and expect €20,000 freelance profit from IT consulting. Roughly what income tax should I plan for?"
 
 ## What the skill does for each question type
 
@@ -53,10 +53,9 @@ The skill's specialty. Mention: when you moved, what you earned abroad before th
 ## Example questions (copy, adapt)
 
 1. *"2026: I'm employed at €70k in Munich, single, no church tax, and starting freelance IT work alongside in Q3, expected €15k profit. What do I owe, what do I register, and by when?"*
-2. *"I moved to Berlin from abroad in September 2026. I earned €60k abroad Jan–Aug and expect €12k freelance here Oct–Dec. Is the German income tax-free because it's below the Grundfreibetrag?"* (Spoiler: no — ask the skill why.)
-3. *"My freelance business bought a €1,200 laptop and a €25,000 car. How is each depreciated, and what records do I need?"*
+2. *"I moved to Germany from Poland in May 2026. I earned €60k abroad Jan–Apr and expect €14k freelance here May–Dec. Is the German income tax-free because it's below the Grundfreibetrag?"* (Spoiler: no — ask the skill why.)3. *"My freelance business bought a €1,200 laptop and a €25,000 car. How is each depreciated, and what records do I need?"*
 4. *"My only client is one company that tells me when and how to work. Am I actually self-employed for tax purposes?"*
-5. *"Berlin, 2026, Gewerbe, expected profit €60k after the Freibetrag. What's my Gewerbesteuer and what do I actually feel after § 35 EStG?"*
+5. *"Hamburg, 2026, Gewerbe, expected profit €60k after the Freibetrag. What's my Gewerbesteuer and what do I actually feel after § 35 EStG?"*
 
 ## What the skill will refuse (and why that's good)
 

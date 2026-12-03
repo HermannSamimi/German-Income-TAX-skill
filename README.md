@@ -1,5 +1,7 @@
 # German Income Tax Skill — for any LLM agent
 
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-%E2%98%95-FFDD00?style=flat&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/hermannsamimi)
+
 A professional-grade system prompt / skill that turns any capable LLM into a **rigorous German income-tax adviser** — one that cites the exact paragraph, fetches the current statute before stating any number, shows its computation, and refuses to guess.
 
 **Covers:** income tax (EStG), VAT (UStG), trade tax (GewStG), tax procedure (AO), freelancer vs. Gewerbe classification, Kleinunternehmer, reverse-charge EU invoicing, depreciation (AfA/GWG), Progressionsvorbehalt, joint assessment/splitting, employment + side-business mixes, cross-border relocations, and the real deadline calendar.
@@ -47,9 +49,9 @@ Use `SKILL.md` as the **system prompt**, and wire a tool that can `GET` the stat
 
 ## Quick example
 
-**Question:** *"I moved from Estonia to Germany in October 2026, earned €48k there Jan–Oct, and will have €9k freelance income Nov–Dec. Do I pay German tax on the €9k? Everyone tells me it's tax-free because it's under the Grundfreibetrag."*
+**Question:** *"I moved to Germany from the Netherlands in June 2026, earned €52k there Jan–May, and will have €11k freelance income Jun–Dec. Do I pay German tax on the €11k? Everyone tells me it's tax-free because it's under the Grundfreibetrag."*
 
-**Expected skill behavior:** identify § 32b Abs. 1 Nr. 2 EStG Progressionsvorbehalt from the relocation pattern, fetch the norm, explain that the €48k sets the *rate* (~16%) on the German income → ~€1,400 tax, not €0; mark the estimate ⚠ until the 2026 tariff computation runs; list the filings (ESt return + EÜR + VAT pre-registrations) with deadlines and norms.
+**Expected skill behavior:** identify § 32b Abs. 1 Nr. 2 EStG Progressionsvorbehalt from the relocation pattern, fetch the norm, explain that the €52k sets the *rate* (~16%) on the German income → ~€1,800 tax, not €0; mark the estimate ⚠ until the 2026 tariff computation runs; list the filings (ESt return + EÜR + VAT pre-registrations) with deadlines and norms.
 
 ## What this is NOT
 
@@ -66,3 +68,13 @@ MIT — use it, fork it, improve it. **No warranty.** Tax answers produced with 
 ## Verifying the skill itself
 
 The statute references in this skill were verified against gesetze-im-internet.de at publication time (§ 32a EStG tariff 2026: Grundfreibetrag €12,348; § 19 UStG Kleinunternehmer €25,000/€100,000). German tax law changes — the skill's first rule exists precisely because this paragraph will age.
+
+## ⭐ Support this project
+
+If this skill saved you a wrong answer, a bad plan, or a trip to the Steuerberater — **please leave a star on this repository.** Stars are what help other people find it, and they're free.
+
+And if you'd like to support the work that goes into maintaining and improving it:
+
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-%E2%98%95-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/hermannsamimi)
+
+**[buymeacoffee.com/hermannsamimi](https://buymeacoffee.com/hermannsamimi)** — every coffee funds the next skill.
