@@ -56,6 +56,8 @@ The skill's specialty. Mention: when you moved, what you earned abroad before th
 2. *"I moved to Germany from Poland in May 2026. I earned €60k abroad Jan–Apr and expect €14k freelance here May–Dec. Is the German income tax-free because it's below the Grundfreibetrag?"* (Spoiler: no — ask the skill why.)3. *"My freelance business bought a €1,200 laptop and a €25,000 car. How is each depreciated, and what records do I need?"*
 4. *"My only client is one company that tells me when and how to work. Am I actually self-employed for tax purposes?"*
 5. *"Hamburg, 2026, Gewerbe, expected profit €60k after the Freibetrag. What's my Gewerbesteuer and what do I actually feel after § 35 EStG?"*
+6. *"I'm a solo IT consultant expecting €80k profit. Everyone says I should found a GmbH for liability and taxes. Should I? Compute both worlds with my numbers."*
+7. *"My co-founder and I are starting a design studio together. GbR or UG — what changes for our taxes and our personal liability?"*
 
 ## What the skill will refuse (and why that's good)
 
@@ -75,8 +77,8 @@ A: By design, it doesn't carry year-specific numbers — it fetches them from ge
 **Q: German or English?**
 A: Both. Ask in either; the norms get quoted in German either way.
 
-**Q: Does it cover corporate tax (GmbH)?**
-A: Only the should-I-be-a-company question at the edges. KStG, payroll operation, inheritance tax are out of scope — it says so instead of improvising.
+**Q: Does it cover corporate tax (GmbH/UG)?**
+A: It covers the *decision* deeply — Workflow H computes Einzelunternehmen vs. UG/GmbH vs. GbR side by side with your numbers (taxes, liability, insurance, bookkeeping, losses, exit). What stays out of scope is running an existing GmbH's ongoing corporate structuring and KSt returns — that's where it says "licensed advisor" instead of improvising.
 
 **Q: Can I trust the computation?**
 A: The arithmetic is shown, so you can check every step, and every input is either a fetched norm or your own number. Trust the process; verify before filing; that's the ⚠ rule.

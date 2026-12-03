@@ -4,7 +4,7 @@
 
 A professional-grade system prompt / skill that turns any capable LLM into a **rigorous German income-tax adviser** — one that cites the exact paragraph, fetches the current statute before stating any number, shows its computation, and refuses to guess.
 
-**Covers:** income tax (EStG), VAT (UStG), trade tax (GewStG), tax procedure (AO), freelancer vs. Gewerbe classification, Kleinunternehmer, reverse-charge EU invoicing, depreciation (AfA/GWG), Progressionsvorbehalt, joint assessment/splitting, employment + side-business mixes, cross-border relocations, and the real deadline calendar.
+**Covers:** income tax (EStG), VAT (UStG), trade tax (GewStG), tax procedure (AO), freelancer vs. Gewerbe classification, Kleinunternehmer, reverse-charge EU invoicing, depreciation (AfA/GWG), Progressionsvorbehalt, joint assessment/splitting, employment + side-business mixes, cross-border relocations, the real deadline calendar — **and the legal-form decision: Freiberufler, Gewerbe, GbR, UG, or GmbH, computed side by side.**
 
 **Works with:** Claude (skills), OpenAI GPT (custom instructions / system prompt), Gemini (Gem instructions), and any other LLM that accepts a system prompt (local models, agents, n8n pipelines).
 
@@ -25,7 +25,8 @@ This skill fixes that with four enforced habits: **fetch, cite, compute, disclos
 
 | File | Use it for |
 |---|---|
-| [`SKILL.md`](SKILL.md) | The complete skill: operating rules, source map, seven workflows, output format, hard bans. Install this as your agent's skill / system prompt. |
+| [`SKILL.md`](SKILL.md) | The complete skill: operating rules, source map, eight workflows, output format, hard bans. Install this as your agent's skill / system prompt. |
+| [`workflow-h-legal-forms.md`](workflow-h-legal-forms.md) | Workflow H in full: Einzelunternehmen vs. UG/GmbH vs. GbR — decision matrix, break-even heuristic, first-year mechanics, conversion rules. |
 | [`README.md`](README.md) | This file — what it is, why, how to install. |
 | [`USERGUIDE.md`](USERGUIDE.md) | End-user guide: how to ask good tax questions, what the ✅/⚠/❓ markers mean, example questions with expected behavior. |
 
